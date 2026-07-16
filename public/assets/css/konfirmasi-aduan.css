@@ -1,0 +1,515 @@
+.confirmation-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 64px 0 72px;
+    background: #f4f7fb;
+}
+
+.confirmation-wrapper {
+    width: 100%;
+    max-width: 770px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.confirmation-icon,
+.confirmation-icon-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 78px;
+    height: 78px;
+    margin: 0 auto 22px;
+    background: #dcfce7;
+    border-radius: 50%;
+}
+
+.confirmation-icon span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: #16a34a;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.confirmation-icon img,
+.confirmation-icon-main img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.confirmation-header {
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+.confirmation-header h1 {
+    margin-bottom: 14px;
+    color: var(--text-dark);
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.confirmation-header p {
+    max-width: 560px;
+    margin: 0 auto;
+    color: #5f6b7a;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.ticket-card {
+    width: 100%;
+    margin-top: 40px;
+    padding: 40px 32px 36px;
+    background: #ffffff;
+    border: 1px solid #dbe3ef;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.ticket-label {
+    margin-bottom: 12px;
+    color: #5f6b7a;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.ticket-code {
+    margin-bottom: 32px;
+    color: var(--primary);
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.ticket-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.ticket-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 170px;
+    min-height: 50px;
+    padding: 11px 20px;
+    background: #ffffff;
+    color: #111827;
+    border: 1.5px solid #aab4c3;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    cursor: pointer;
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.ticket-btn img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.ticket-btn.primary {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 5px 12px rgba(0, 87, 217, 0.22);
+}
+
+.ticket-btn.primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    box-shadow: 0 7px 16px rgba(0, 87, 217, 0.28);
+    transform: translateY(-2px);
+}
+
+.ticket-btn.outline:hover {
+    background: #f1f5f9;
+    border-color: #8f9aaa;
+    transform: translateY(-2px);
+}
+
+.ticket-btn:active {
+    transform: translateY(0);
+}
+
+.ticket-note {
+    color: #526071;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.copy-alert {
+    display: none;
+    margin-top: 12px;
+    color: #16a34a;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.copy-alert.show {
+    display: block;
+}
+
+.confirmation-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+    margin-top: 30px;
+    padding: 24px 28px;
+    background: #e8f6ff;
+    border: 1px solid #b7e1fa;
+    border-radius: 14px;
+    text-align: left;
+}
+
+.confirmation-info > div {
+    min-width: 0;
+}
+
+.confirmation-info img {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
+    object-fit: contain;
+}
+
+.confirmation-info h3 {
+    margin-bottom: 8px;
+    color: #075985;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.confirmation-info ul {
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.confirmation-info li {
+    margin-bottom: 8px;
+    color: #29445a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.confirmation-info li:last-child {
+    margin-bottom: 0;
+}
+
+.confirmation-bottom-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    margin-top: 36px;
+}
+
+.confirmation-bottom-actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 54px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.confirmation-bottom-actions a img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.btn-track {
+    background: var(--primary);
+    color: #ffffff;
+    border: 1.5px solid var(--primary);
+    box-shadow: 0 5px 12px rgba(0, 87, 217, 0.24);
+}
+
+.btn-track:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    box-shadow: 0 7px 16px rgba(0, 87, 217, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn-home {
+    background: #ffffff;
+    color: #111827;
+    border: 1.5px solid #aab4c3;
+}
+
+.btn-home:hover {
+    background: #f1f5f9;
+    border-color: #8f9aaa;
+    transform: translateY(-2px);
+}
+
+.btn-track:active,
+.btn-home:active {
+    transform: translateY(0);
+}
+
+.logo-footer img {
+    width: 150px;
+    height: 75px;
+    object-fit: contain;
+}
+
+@media print {
+    .navbar,
+    .footer,
+    .confirmation-info,
+    .confirmation-bottom-actions,
+    .ticket-actions,
+    .copy-alert {
+        display: none !important;
+    }
+
+    html,
+    body {
+        background: #ffffff !important;
+    }
+
+    .confirmation-page {
+        min-height: auto;
+        padding: 30px 0;
+        background: #ffffff !important;
+    }
+
+    .confirmation-wrapper {
+        max-width: 100%;
+    }
+
+    .confirmation-header h1 {
+        color: #111827;
+    }
+
+    .ticket-card {
+        margin-top: 30px;
+        border: 1px solid #111827;
+        box-shadow: none;
+    }
+
+    .ticket-code {
+        color: #111827;
+    }
+}
+
+@media (max-width: 992px) {
+    .confirmation-wrapper {
+        max-width: 100%;
+    }
+
+    .confirmation-page {
+        padding: 56px 0 64px;
+    }
+}
+
+@media (max-width: 768px) {
+    .confirmation-page {
+        padding: 44px 0 54px;
+    }
+
+    .confirmation-icon,
+    .confirmation-icon-main {
+        width: 68px;
+        height: 68px;
+        margin-bottom: 18px;
+    }
+
+    .confirmation-icon span {
+        width: 38px;
+        height: 38px;
+        font-size: 25px;
+    }
+
+    .confirmation-icon img,
+    .confirmation-icon-main img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .confirmation-header h1 {
+        margin-bottom: 12px;
+        font-size: 30px;
+    }
+
+    .confirmation-header p {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .ticket-card {
+        margin-top: 32px;
+        padding: 32px 22px 30px;
+        border-radius: 14px;
+    }
+
+    .ticket-code {
+        margin-bottom: 28px;
+        font-size: 34px;
+    }
+
+    .confirmation-info {
+        margin-top: 26px;
+        padding: 20px 22px;
+    }
+
+    .confirmation-bottom-actions {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 520px) {
+    .confirmation-page {
+        padding: 36px 0 46px;
+    }
+
+    .confirmation-icon,
+    .confirmation-icon-main {
+        width: 62px;
+        height: 62px;
+        margin-bottom: 16px;
+    }
+
+    .confirmation-icon span {
+        width: 35px;
+        height: 35px;
+        font-size: 22px;
+    }
+
+    .confirmation-header h1 {
+        font-size: 27px;
+    }
+
+    .confirmation-header p {
+        font-size: 14px;
+    }
+
+    .ticket-card {
+        margin-top: 28px;
+        padding: 26px 16px 24px;
+    }
+
+    .ticket-label {
+        margin-bottom: 10px;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .ticket-code {
+        margin-bottom: 24px;
+        font-size: 29px;
+    }
+
+    .ticket-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .ticket-btn {
+        width: 100%;
+        min-width: 0;
+        min-height: 50px;
+    }
+
+    .ticket-note {
+        font-size: 12px;
+    }
+
+    .confirmation-info {
+        gap: 12px;
+        padding: 18px 16px;
+    }
+
+    .confirmation-info img {
+        flex-basis: 22px;
+        width: 22px;
+        height: 22px;
+    }
+
+    .confirmation-info h3 {
+        font-size: 15px;
+    }
+
+    .confirmation-info li {
+        font-size: 13px;
+    }
+
+    .confirmation-bottom-actions {
+        margin-top: 26px;
+    }
+
+    .confirmation-bottom-actions a {
+        min-height: 52px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .confirmation-header h1 {
+        font-size: 25px;
+    }
+
+    .ticket-card {
+        padding: 24px 14px 22px;
+    }
+
+    .ticket-code {
+        font-size: 25px;
+    }
+
+    .confirmation-info {
+        flex-direction: column;
+    }
+
+    .confirmation-bottom-actions a {
+        padding: 11px 14px;
+    }
+}

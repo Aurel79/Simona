@@ -1,0 +1,481 @@
+.tracking-confirmation-page {
+    background: #f4f7fb;
+    min-height: 100vh;
+    padding: 70px 0 76px;
+}
+
+.tracking-wrapper {
+    max-width: 1020px;
+    margin: 0 auto;
+}
+
+/* Header */
+.tracking-header {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 64px;
+}
+
+.tracking-icon-main {
+    width: 78px;
+    height: 78px;
+    margin: 0 auto 26px;
+    border-radius: 50%;
+    background: #dfe6ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tracking-icon-main img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+}
+
+.tracking-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+}
+
+.tracking-header p {
+    font-size: 15px;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* Search Box */
+.tracking-search-card {
+    max-width: 670px;
+    margin: 0 auto 70px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 34px 32px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.tracking-form-group {
+    margin-bottom: 24px;
+}
+
+.tracking-form-group label {
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.tracking-input {
+    width: 100%;
+    height: 50px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 0 16px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #111827;
+    outline: none;
+    background: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.tracking-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0, 87, 217, 0.12);
+}
+
+.tracking-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.tracking-btn {
+    height: 50px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 800;
+    font-family: inherit;
+    border: 1.5px solid var(--primary);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    transition: all 0.25s ease;
+}
+
+.tracking-btn-primary {
+    background: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 6px 12px rgba(0, 87, 217, 0.28);
+}
+
+.tracking-btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.tracking-btn-outline {
+    background: #ffffff;
+    color: var(--primary);
+}
+
+.tracking-btn-outline:hover {
+    background: #eef5ff;
+    transform: translateY(-2px);
+}
+
+.upload-input {
+    display: none;
+}
+
+.complaint-detail-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 64px;
+}
+
+.complaint-detail-header {
+    background: #f8fafc;
+    padding: 28px 34px;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.complaint-code {
+    font-size: 26px;
+    font-weight: 800;
+    color: #003b95;
+    margin-right: 6px;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 24px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.status-process {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.status-done {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-rejected {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.priority-low {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.priority-medium {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.priority-high {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.priority-urgent {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.complaint-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px 48px;
+    padding: 34px;
+}
+
+.info-item span {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #8a94a6;
+    margin-bottom: 8px;
+}
+
+.info-item strong {
+    display: block;
+    font-size: 16px;
+    font-weight: 800;
+    color: #202733;
+}
+
+.complaint-message {
+    padding: 32px 34px 36px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.complaint-message label {
+    display: block;
+    font-size: 13px;
+    font-weight: 800;
+    color: #6b7280;
+    margin-bottom: 12px;
+}
+
+.message-box {
+    background: #f1f4f8;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 24px 26px;
+}
+
+.message-box p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+.history-section {
+    max-width: 940px;
+    margin: 0 auto;
+}
+
+.history-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #003b95;
+    margin-bottom: 38px;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 54px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    top: 8px;
+    bottom: 18px;
+    width: 1.5px;
+    background: #cbd5e1;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 48px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -44px;
+    top: 6px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #cbd5e1;
+}
+
+.timeline-item.active .timeline-dot {
+    width: 15px;
+    height: 15px;
+    background: var(--primary);
+    box-shadow: 0 0 0 4px #dbeafe;
+}
+
+.timeline-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 18px;
+    padding: 24px 26px;
+}
+
+.timeline-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 10px;
+}
+
+.timeline-card h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: #003b95;
+}
+
+.timeline-date {
+    font-size: 12px;
+    color: #6b7280;
+    white-space: nowrap;
+}
+
+.timeline-card p {
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+.admin-note {
+    margin-top: 16px;
+    background: #f1f4f8;
+    border-left: 4px solid #c7d2fe;
+    border-radius: 8px;
+    padding: 16px 18px;
+}
+
+.admin-note strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    color: #003b95;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.admin-note p {
+    font-size: 13px;
+    font-style: italic;
+    color: #374151;
+}
+
+.timeline-current {
+    padding-top: 3px;
+}
+
+.timeline-current h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: #003b95;
+    margin-bottom: 8px;
+}
+
+.timeline-current p {
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.logo-footer img {
+    width: 150px;
+    height: 75px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .tracking-confirmation-page {
+        padding: 52px 0 64px;
+    }
+
+    .tracking-header {
+        margin-bottom: 44px;
+    }
+
+    .tracking-header h1 {
+        font-size: 30px;
+    }
+
+    .tracking-search-card {
+        padding: 28px 22px;
+        margin-bottom: 48px;
+    }
+
+    .tracking-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .complaint-detail-header {
+        padding: 24px 22px;
+    }
+
+    .complaint-code {
+        width: 100%;
+        font-size: 22px;
+    }
+
+    .complaint-info-grid {
+        grid-template-columns: 1fr;
+        padding: 26px 22px;
+        gap: 22px;
+    }
+
+    .complaint-message {
+        padding: 26px 22px 30px;
+    }
+
+    .history-title {
+        font-size: 23px;
+    }
+
+    .timeline {
+        padding-left: 38px;
+    }
+
+    .timeline::before {
+        left: 13px;
+    }
+
+    .timeline-dot {
+        left: -31px;
+    }
+
+    .timeline-card-header {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .timeline-date {
+        white-space: normal;
+    }
+}
+
+@media (max-width: 480px) {
+    .tracking-icon-main {
+        width: 68px;
+        height: 68px;
+    }
+
+    .tracking-header h1 {
+        font-size: 28px;
+    }
+
+    .complaint-code {
+        font-size: 20px;
+    }
+
+    .timeline {
+        padding-left: 30px;
+    }
+
+    .timeline-dot {
+        left: -25px;
+    }
+}
